@@ -23,6 +23,8 @@
 # misc
 .DS_Store
 *.pem
+# accidental path-like junk at repo root
+*sshknown_hosts
 
 # debug
 npm-debug.log*
